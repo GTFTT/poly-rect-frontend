@@ -1,0 +1,9 @@
+.container {
+    height: 100%;
+}
+
+.containerArrow {
+    cursor: pointer;
+    position: absolute;
+    top: 2rem;
+}

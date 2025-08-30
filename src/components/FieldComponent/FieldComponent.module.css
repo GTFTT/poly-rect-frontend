@@ -1,0 +1,24 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+    min-height: 2rem;
+    width: 100%;
+    flex-direction: row;
+    border: 2px solid black;
+    border-radius: 0.5rem;
+    padding: 0.3rem;
+    font-size: 0.8rem;
+}
+
+.label {
+    color: #C1C1C1;
+    overflow: hidden;
+    max-width: 70%;
+}
+
+.value {
+    color: #7C0000;
+    text-align: right;
+    text-wrap-mode: nowrap;
+    width: fit-content;
+}

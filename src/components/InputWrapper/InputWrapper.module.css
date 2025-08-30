@@ -1,0 +1,18 @@
+.wrapperContentContainer {
+    display: inline-block;
+    background-color: rgb(34, 38, 42);
+    border-radius: 0.375rem;
+    padding: 0.2rem;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 3rem;
+    gap: 0.2rem;
+    padding: 0.2rem 0 0.2rem 0;
+}
+
+.label {
+    font-size: 0.8rem;
+}

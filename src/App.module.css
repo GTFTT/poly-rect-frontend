@@ -1,0 +1,19 @@
+.appContainer {
+    height: 100%;
+}
+
+.container {
+    padding-top: 1.5rem;
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+}
+
+.containerStats {
+    padding: 0;
+}
+
+.containerContent {
+    padding: 0.5rem 2rem 0.5rem 2rem;
+    width: 100%;
+}

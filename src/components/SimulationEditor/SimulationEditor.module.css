@@ -1,0 +1,17 @@
+.container {
+    height: 100%;
+    background-color: gray;
+    position: relative;
+}
+
+.canvasContainer {
+    height: 100%;
+    overflow: hidden;
+}
+
+.canvas {
+    border: 2px solid black;
+    width: 100%;
+    height: auto;
+    position: absolute;
+}
